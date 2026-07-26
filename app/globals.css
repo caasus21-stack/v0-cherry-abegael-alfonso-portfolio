@@ -3,7 +3,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Dark navy theme for Cherry Sus portfolio */
+/* Dark navy theme for Cherry Abegael Afonso portfolio */
 :root {
   --background: oklch(0.15 0.02 250);
   --foreground: oklch(0.95 0.01 250);

@@ -14,8 +14,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'Cherry Sus — Technical VA · AI Automation Specialist',
-  description: 'Operations-driven Technical VA with expertise in AI automation, workflow building, and admin support. Helping businesses streamline workflows and automate repetitive tasks.',
+  title: 'Cherry Abegael Afonso — Senior Data Engineer',
+  description: 'Senior Data Engineer with 12+ years of expertise designing enterprise-scale data platforms, ETL pipelines, cloud migration, and data quality engineering.',
   generator: 'v0.app',
   icons: {
     icon: [
