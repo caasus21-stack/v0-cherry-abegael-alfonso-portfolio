@@ -38,12 +38,12 @@ export function Hero() {
           {/* Main Heading */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight text-balance">
             Hello, I&apos;m{" "}
-            <span className="text-primary">Cherry Sus!</span>
+            <span className="text-primary">Cherry Abegael Afonso!</span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground mb-4 font-medium">
-            Senior Data Engineer │ Cloud Architect │ AI-Assisted Developer
+            Senior Data Engineer │ AI-Assisted Developer
           </p>
 
           {/* Description */}
