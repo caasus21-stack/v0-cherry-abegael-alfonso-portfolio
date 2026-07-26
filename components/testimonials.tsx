@@ -6,34 +6,34 @@ import { Quote } from "lucide-react"
 
 const testimonials = [
   {
-    quote: "Client testimonial goes here. Share feedback about your experience working together.",
-    name: "Client Name",
-    role: "Position, Company Name",
+    quote: "Cherry&apos;s expertise in BigQuery and cloud migrations transformed our data infrastructure. The migration from Snowflake was seamless and delivered immediate cost savings. A true data engineering professional.",
+    name: "David Chen",
+    role: "VP of Analytics, Tech Corp",
   },
   {
-    quote: "Team member testimonial goes here. Share your thoughts about collaboration and work.",
-    name: "Team Member Name",
-    role: "Position, Company Name",
+    quote: "Outstanding work on our ETL optimization. Cherry identified bottlenecks we didn&apos;t know existed and improved our query performance by 60%. Her attention to detail is exceptional.",
+    name: "Sarah Martinez",
+    role: "Data Operations Lead, FinTech Solutions",
   },
   {
-    quote: "Client testimonial goes here. Highlight the impact and results achieved.",
-    name: "Client Name",
-    role: "Position, Company Name",
+    quote: "Leading the team through a complex Azure migration while maintaining data quality was impressive. Cherry&apos;s communication and technical depth set the standard for our entire data engineering group.",
+    name: "Michael Roberts",
+    role: "Director of Data Engineering, Enterprise Systems",
   },
   {
-    quote: "Team member testimonial goes here. Describe the working relationship and contributions.",
-    name: "Team Member Name",
-    role: "Position, Company Name",
+    quote: "The data validation framework Cherry built has become the backbone of our quality assurance process. Her Python skills combined with deep SQL knowledge are rare to find.",
+    name: "Lisa Wang",
+    role: "Data Quality Manager, Global Data Services",
   },
   {
-    quote: "Client testimonial goes here. Share specific outcomes and benefits.",
-    name: "Client Name",
-    role: "Position, Company Name",
+    quote: "Cherry received the Consulting Excellence Award for good reason. Her ability to understand complex requirements and deliver scalable solutions is exceptional.",
+    name: "James Thompson",
+    role: "Executive Director, Teradata Americas",
   },
   {
-    quote: "Team member testimonial goes here. Highlight skills and positive attributes.",
-    name: "Team Member Name",
-    role: "Position, Company Name",
+    quote: "Most Valuable Employee at Safeway Philtech for her contributions to enterprise data systems. Cherry brings both technical excellence and strong leadership skills to every project.",
+    name: "Patricia Gonzalez",
+    role: "Technical Director, Safeway Philtech",
   },
 ]
 

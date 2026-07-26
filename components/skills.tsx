@@ -13,60 +13,73 @@ import {
 
 const skillCategories = [
   {
-    title: "Automation & AI Workflows",
+    title: "Data Engineering",
     skills: [
-      "AI Workflow Building",
-      "API Integration",
-      "HTTP & Webhooks",
-      "JSON Mapping",
+      "Data Pipelines & ETL Development",
+      "Data Integration & Migration",
+      "Data Warehousing & Architecture",
+      "Data Validation & Quality Engineering",
     ],
   },
   {
-    title: "Data Engineering Foundation",
+    title: "Programming Languages",
     skills: [
-      "Data Pipeline Design",
-      "ETL Processes",
-      "Database Management",
-      "Data Quality & Validation",
-    ],
-  },
-  {
-    title: "Design & Planning",
-    skills: [
-      "Wireframing",
+      "Python",
+      "SQL",
+      "Shell Scripting",
       "Prompt Engineering",
-      "Workflow Documentation",
     ],
   },
   {
-    title: "Operations & Support",
+    title: "Cloud Platforms",
     skills: [
-      "Error Troubleshooting",
-      "Website Management",
-      "Admin & Operations Support",
+      "Google Cloud Platform (BigQuery)",
+      "Microsoft Azure",
+      "Cloud Migration & Architecture",
+      "Performance Optimization",
     ],
   },
   {
-    title: "Collaboration & Productivity Tools",
+    title: "Data Platforms & Databases",
     skills: [
-      "Jira (task tracking and project management)",
-      "Confluence (documentation)",
+      "Snowflake",
+      "BigQuery",
+      "SQL Server",
+      "Oracle, Db2, Teradata",
+    ],
+  },
+  {
+    title: "Orchestration & DevOps",
+    skills: [
+      "Apache Airflow",
+      "GitHub & CI/CD",
+      "Data Pipeline Automation",
+    ],
+  },
+  {
+    title: "AI & Analytics",
+    skills: [
+      "OpenAI & Azure OpenAI",
+      "Claude & GitHub Copilot",
+      "Power BI & Star Schema Design",
+      "AI-Assisted Development",
     ],
   },
 ]
 
 const tools = [
-  { name: "Zapier", icon: Zap },
-  { name: "Make", icon: Cloud },
-  { name: "n8n", icon: Database },
-  { name: "Notion", icon: FileText },
-  { name: "Asana", icon: Trello },
-  { name: "Slack", icon: MessageSquare },
-  { name: "Google Workspace", icon: Mail },
-  { name: "Calendly", icon: Calendar },
-  { name: "Jira", icon: Trello },
-  { name: "Confluence", icon: FileText },
-  { name: "SQL", icon: Database },
+  { name: "BigQuery", icon: Cloud },
+  { name: "Snowflake", icon: Database },
+  { name: "Python", icon: FileText },
+  { name: "Apache Airflow", icon: Zap },
+  { name: "Microsoft Azure", icon: Cloud },
+  { name: "Google Cloud", icon: Cloud },
+  { name: "SQL Server", icon: Database },
+  { name: "GitHub", icon: FileText },
+  { name: "Power BI", icon: Trello },
+  { name: "Oracle", icon: Database },
+  { name: "OpenAI", icon: Zap },
+  { name: "Azure OpenAI", icon: Cloud },
 ]
 
 export function Skills() {

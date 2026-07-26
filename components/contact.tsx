@@ -21,44 +21,34 @@ export function Contact() {
           <Card className="bg-card border-border">
             <CardHeader className="text-center pb-2">
               <CardTitle className="text-2xl text-foreground">
-                Ready to streamline your business?
+                Ready to transform your data infrastructure?
               </CardTitle>
               <CardDescription className="text-muted-foreground max-w-xl mx-auto">
-                Let&apos;s discuss how I can help automate your workflows, 
-                manage your operations, and give you back valuable time.
+                Let&apos;s discuss how I can help you build scalable data platforms, 
+                optimize your pipelines, and unlock insights from your enterprise data.
               </CardDescription>
             </CardHeader>
             <CardContent className="pt-6">
               <div className="flex flex-col items-center gap-6">
-                {/* CTA Button */}
-                <Button size="lg" className="gap-2 text-base" asChild>
-                  <Link href="https://calendly.com" target="_blank" rel="noopener noreferrer">
-                    <Calendar className="w-5 h-5" />
-                    Schedule a Call
-                  </Link>
-                </Button>
-
                 {/* Contact Info */}
-                <div className="flex flex-col md:flex-row items-center gap-6 mt-6 pt-6 border-t border-border w-full justify-center">
+                <div className="flex flex-col md:flex-row items-center gap-6 pt-2 w-full justify-center">
                   <Link 
-                    href="mailto:cherry.sus@email.com" 
+                    href="mailto:cherryabegael.sus@icloud.com" 
                     className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                   >
                     <Mail className="w-4 h-4" />
-                    <span>cherry.sus@email.com</span>
+                    <span>cherryabegael.sus@icloud.com</span>
                   </Link>
                   <Link 
-                    href="https://linkedin.com" 
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="tel:+63998-586-9352" 
                     className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                   >
-                    <Linkedin className="w-4 h-4" />
-                    <span>LinkedIn</span>
+                    <Calendar className="w-4 h-4" />
+                    <span>+63 998-586-9352</span>
                   </Link>
                   <div className="flex items-center gap-2 text-muted-foreground">
                     <MapPin className="w-4 h-4" />
-                    <span>Philippines</span>
+                    <span>Las Piñas City, Philippines</span>
                   </div>
                 </div>
               </div>

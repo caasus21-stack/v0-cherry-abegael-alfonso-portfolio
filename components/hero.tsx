@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { ArrowRight, Sparkles, User } from "lucide-react"
 
-const tools = ["n8n", "MAKE", "Zapier", "GHL"]
+const tools = ["BigQuery", "Python", "SQL", "Snowflake", "Azure"]
 
 export function Hero() {
   return (
@@ -24,7 +24,7 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              <span className="text-primary">AI Active</span>
+              <span className="text-primary">12+ Years Experience</span>
             </Badge>
             <div className="flex gap-2">
               {tools.map((tool) => (
@@ -43,17 +43,16 @@ export function Hero() {
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground mb-4 font-medium">
-            Technical VA │ AI Automation Specialist │ Data Engineer
+            Senior Data Engineer │ Cloud Architect │ AI-Assisted Developer
           </p>
 
           {/* Description */}
           <p className="text-base md:text-lg text-muted-foreground mb-8 max-w-2xl leading-relaxed">
-            I&apos;m an operations-driven Technical VA with a strong foundation in data engineering 
-            and extensive experience in operations and admin support. I help businesses stay organized, 
-            streamline workflows, and automate repetitive tasks by leveraging my expertise in AI workflow 
-            building, API integrations, JSON mapping, and error troubleshooting. My background in data 
-            engineering allows me to design automation systems that are not only efficient but also 
-            data-driven and scalable, empowering teams to focus on what matters most.
+            Senior Data Engineer with 12+ years of expertise designing, modernizing, and optimizing enterprise-scale 
+            data platforms across cloud and on-premises environments. Specialized in ETL pipelines, cloud migration, 
+            data warehousing, Python automation, and data quality engineering. Experienced with Google Cloud Platform (BigQuery), 
+            Microsoft Azure, and AI-assisted tools. I help organizations build scalable, efficient data solutions that 
+            drive business intelligence and strategic decision-making.
           </p>
 
           {/* CTA Buttons */}

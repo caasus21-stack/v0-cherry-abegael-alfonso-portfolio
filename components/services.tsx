@@ -4,23 +4,23 @@ import { Settings, Zap, Globe, Workflow } from "lucide-react"
 const services = [
   {
     icon: Zap,
-    title: "AI & Automation",
-    description: "Workflow building with Zapier, Make, n8n & GHL. API integrations, webhooks, JSON mapping, prompt engineering, and generative AI implementation.",
+    title: "ETL Pipeline Design & Development",
+    description: "Design and build scalable data pipelines for enterprise environments. Expertise in Snowflake, BigQuery, and cloud-native ETL solutions. Transform complex data requirements into efficient, maintainable pipelines.",
   },
   {
     icon: Globe,
-    title: "Technical VA Services",
-    description: "Website creation, wireframing, tool & systems setup, error troubleshooting, graphic design, and process improvement & optimization.",
+    title: "Cloud Migration & Modernization",
+    description: "Migrate legacy data systems to modern cloud platforms. Expert in moving workloads from on-premises to Google Cloud Platform and Microsoft Azure with minimal disruption and maximum efficiency.",
   },
   {
     icon: Settings,
-    title: "Operations & Admin Support",
-    description: "Project management, meeting coordination, SOP creation, CRM upkeep, calendar management, onboarding & training, and state compliance filing.",
+    title: "Data Quality & Validation Engineering",
+    description: "Build comprehensive data quality frameworks and validation systems. Ensure data accuracy, consistency, and integrity across all pipeline stages with automated reconciliation and quality controls.",
   },
   {
     icon: Workflow,
-    title: "Process Optimization",
-    description: "Streamlining business operations, creating efficient workflows, documentation systems, and implementing best practices for team productivity.",
+    title: "Performance Optimization & Architecture",
+    description: "Optimize data platform performance through advanced SQL tuning, architecture improvements, and scalability design. Deliver faster query execution and reduced operational costs at enterprise scale.",
   },
 ]
 
